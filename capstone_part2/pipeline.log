@@ -1,0 +1,229 @@
+2026-11-30 21:42:10 | INFO | __main__ | Starting Task 1 data pipeline.
+2026-11-30 21:42:10 | INFO | __main__ | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 21:42:10 | INFO | __main__ | Schema validation passed. All 9 expected columns are present.
+2026-11-30 21:42:10 | INFO | __main__ | Completed step: date/time parsing and validation.
+2026-11-30 21:42:10 | WARNING | __main__ | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 21:42:10 | INFO | __main__ | Completed step: categorical value standardisation.
+2026-11-30 21:42:10 | WARNING | __main__ | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 21:42:10 | INFO | __main__ | Completed step: duplicate row check and removal.
+2026-11-30 21:42:10 | WARNING | __main__ | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 21:42:10 | WARNING | __main__ | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 21:42:10 | WARNING | __main__ | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 21:42:10 | WARNING | __main__ | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 21:42:10 | INFO | __main__ | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 21:42:10 | INFO | __main__ | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 21:46:45 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 21:46:45 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 21:46:45 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 21:46:45 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 21:46:45 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 21:46:45 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 21:46:45 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 21:46:45 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 21:46:45 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 21:46:45 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 21:46:45 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 21:46:45 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 21:46:45 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 21:46:45 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 21:46:45 | INFO | __main__ | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 21:46:45 | INFO | __main__ | Engineered time features and cyclical hour encoding.
+2026-11-30 21:46:45 | INFO | __main__ | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 21:46:45 | INFO | __main__ | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 21:46:45 | INFO | __main__ | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 21:46:45 | INFO | __main__ | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 21:52:28 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 21:52:28 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 21:52:28 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 21:52:28 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 21:52:28 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 21:52:28 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 21:52:28 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 21:52:28 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 21:52:28 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 21:52:28 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 21:52:28 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 21:52:28 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 21:52:28 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 21:52:28 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 21:52:28 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 21:52:28 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 21:52:28 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 21:52:28 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 21:52:28 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 21:52:28 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 21:52:28 | INFO | __main__ | Starting Task 3 traffic visualisations.
+2026-11-30 21:52:29 | INFO | __main__ | Saved figure to 'figures/hourly_traffic_demand.png'.
+2026-11-30 21:52:29 | INFO | __main__ | Saved figure to 'figures/weekday_vs_weekend_traffic.png'.
+2026-11-30 21:52:29 | INFO | __main__ | Saved figure to 'figures/weather_vs_traffic.png'.
+2026-11-30 21:52:29 | INFO | __main__ | Completed Task 3 visualisations. Total figures saved: 3.
+2026-11-30 22:00:50 | INFO | __main__ | Invoked CLI command 'peak-hours' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'top': 5}
+2026-11-30 22:00:50 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:00:50 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:00:50 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:00:50 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:00:50 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:00:50 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:00:50 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:00:50 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:00:50 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:00:50 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:00:50 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:00:50 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:00:50 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:00:50 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:00:50 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:00:50 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:00:50 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:00:50 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:00:50 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:00:50 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:00:50 | INFO | __main__ | Invoked CLI command 'compare-daytype' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv'}
+2026-11-30 22:00:50 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:00:50 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:00:50 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:00:50 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:00:51 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:00:51 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:00:51 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:00:51 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:00:51 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:00:51 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:00:51 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:00:51 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:00:51 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:00:51 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:00:51 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:00:51 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:00:51 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:00:51 | INFO | __main__ | Invoked CLI command 'by-datetime' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'datetime': '2016-05-01'}
+2026-11-30 22:00:51 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:00:51 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:00:51 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:00:51 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:00:51 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:00:51 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:00:51 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:00:51 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:00:51 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:00:51 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:00:51 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:00:51 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:00:51 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:00:51 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:00:51 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:00:51 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:00:51 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:00:52 | INFO | __main__ | Invoked CLI command 'by-datetime' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'datetime': 'bad-date'}
+2026-11-30 22:00:52 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:00:52 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:00:52 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:00:52 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:00:52 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:00:52 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:00:52 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:00:52 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:00:52 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:00:52 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:00:52 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:00:52 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:00:52 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:00:52 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:00:52 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:00:52 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:00:52 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:00:52 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:00:52 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:00:52 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:00:52 | ERROR | __main__ | Invalid user input for command 'by-datetime': Malformed date/time 'bad-date'. Please use YYYY-MM-DD or 'YYYY-MM-DD HH:MM'.
+2026-11-30 22:06:05 | INFO | __main__ | Invoked CLI command 'peak-hours' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'top': 5}
+2026-11-30 22:06:05 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:06:05 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:06:05 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:06:05 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:06:05 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:06:05 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:06:05 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:06:05 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:06:05 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:06:05 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:06:05 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:06:05 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:06:05 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:06:05 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:06:05 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:06:05 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:06:05 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:06:05 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:06:05 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:06:05 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:06:05 | INFO | __main__ | Invoked CLI command 'compare-daytype' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv'}
+2026-11-30 22:06:05 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:06:06 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:06:06 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:06:06 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:06:06 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:06:06 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:06:06 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:06:06 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:06:06 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:06:06 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:06:06 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:06:06 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:06:06 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:06:06 | INFO | __main__ | Invoked CLI command 'by-datetime' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'datetime': '2016-05-01'}
+2026-11-30 22:06:06 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:06:06 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:06:06 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:06:06 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:06:06 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:06:06 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:06:06 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:06:06 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:06:06 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:06:06 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:06:06 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:06:06 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:06:06 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:06:06 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:06:06 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:06:07 | INFO | __main__ | Invoked CLI command 'by-datetime' with arguments: {'csv': 'data/Metro_Interstate_Traffic_Volume.csv', 'datetime': 'bad-date'}
+2026-11-30 22:06:07 | INFO | pipeline | Starting Task 1 data pipeline.
+2026-11-30 22:06:07 | INFO | pipeline | Loaded raw dataset from 'data/Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-11-30 22:06:07 | INFO | pipeline | Schema validation passed. All 9 expected columns are present.
+2026-11-30 22:06:07 | INFO | pipeline | Completed step: date/time parsing and validation.
+2026-11-30 22:06:07 | WARNING | pipeline | Standardised 96347 cell(s) across categorical columns (holiday, weather_main, weather_description) due to whitespace/casing inconsistencies.
+2026-11-30 22:06:07 | INFO | pipeline | Completed step: categorical value standardisation.
+2026-11-30 22:06:07 | WARNING | pipeline | Removed 17 duplicate row(s) due to exact duplicate records.
+2026-11-30 22:06:07 | INFO | pipeline | Completed step: duplicate row check and removal.
+2026-11-30 22:06:07 | WARNING | pipeline | Flagged 10 row(s) in 'temp' as missing/impossible (<= 0 Kelvin or missing) for monthly median imputation.
+2026-11-30 22:06:07 | WARNING | pipeline | Flagged 1 row(s) in 'rain_1h' as missing/impossible (< 0 or > 9000 mm) for monthly median imputation.
+2026-11-30 22:06:07 | WARNING | pipeline | Imputed 10 row(s) in 'temp' using month-specific median values.
+2026-11-30 22:06:07 | WARNING | pipeline | Imputed 1 row(s) in 'rain_1h' using month-specific median values.
+2026-11-30 22:06:07 | INFO | pipeline | Completed step: impossible value detection and monthly median imputation.
+2026-11-30 22:06:07 | INFO | pipeline | Task 1 pipeline completed successfully. Final cleaned shape: 48187 rows and 9 columns.
+2026-11-30 22:06:07 | INFO | feature_engineering | Before feature engineering, dataset shape is 48187 rows and 9 columns.
+2026-11-30 22:06:07 | INFO | feature_engineering | Engineered time features and cyclical hour encoding.
+2026-11-30 22:06:07 | INFO | feature_engineering | Engineered weather features and encoded categorical weather indicator.
+2026-11-30 22:06:07 | INFO | feature_engineering | Created scaled features for 'temp_celsius' and 'traffic_volume'.
+2026-11-30 22:06:07 | INFO | feature_engineering | Created 'congestion_level' target using quartile thresholds.
+2026-11-30 22:06:07 | INFO | feature_engineering | After feature engineering, dataset shape is 48187 rows and 20 columns.
+2026-11-30 22:06:07 | ERROR | __main__ | Invalid user input for command 'by-datetime': Malformed date/time 'bad-date'. Please use YYYY-MM-DD or 'YYYY-MM-DD HH:MM'.

@@ -1,0 +1,43 @@
+{
+  "task": "Task 5: Traffic Recommendation System",
+  "focus": "Travel timing recommendation for single-corridor traffic",
+  "profile_source": "fallback_empirical_profile",
+  "recommendations": [
+    {
+      "day_type": "weekday",
+      "weather_condition": "clear",
+      "weather_multiplier": 1.0,
+      "recommended_window": "6:00 AM and 7:00 AM",
+      "estimated_hourly_volume": 2700.0,
+      "baseline_hourly_volume": 2700.0,
+      "recommendation": "For a weekday journey under clear weather conditions, consider travelling between 6:00 AM and 7:00 AM, when traffic volumes are typically lower (estimated ~2,700 vehicles/hr along the corridor)."
+    },
+    {
+      "day_type": "weekday",
+      "weather_condition": "rain",
+      "weather_multiplier": 1.15,
+      "recommended_window": "6:00 AM and 7:00 AM",
+      "estimated_hourly_volume": 3105.0,
+      "baseline_hourly_volume": 2700.0,
+      "recommendation": "For a weekday journey under rain weather conditions (expected traffic factor 1.15x), consider travelling between 6:00 AM and 7:00 AM, when traffic volumes are typically lower (estimated ~3,105 vehicles/hr along the corridor)."
+    },
+    {
+      "day_type": "weekend",
+      "weather_condition": "clear",
+      "weather_multiplier": 1.0,
+      "recommended_window": "6:00 AM and 7:00 AM",
+      "estimated_hourly_volume": 1430.0,
+      "baseline_hourly_volume": 1430.0,
+      "recommendation": "For a weekend journey under clear weather conditions, consider travelling between 6:00 AM and 7:00 AM, when traffic volumes are typically lower (estimated ~1,430 vehicles/hr along the corridor)."
+    },
+    {
+      "day_type": "weekend",
+      "weather_condition": "rain",
+      "weather_multiplier": 1.15,
+      "recommended_window": "6:00 AM and 7:00 AM",
+      "estimated_hourly_volume": 1644.5,
+      "baseline_hourly_volume": 1430.0,
+      "recommendation": "For a weekend journey under rain weather conditions (expected traffic factor 1.15x), consider travelling between 6:00 AM and 7:00 AM, when traffic volumes are typically lower (estimated ~1,644 vehicles/hr along the corridor)."
+    }
+  ]
+}

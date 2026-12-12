@@ -1,0 +1,12 @@
+{
+  "task": "Task 6.5: Alerting",
+  "source_monitoring_artifact": "task6_4_monitoring_summary.json",
+  "system_status": "ALERT / Requires investigation",
+  "error_drift_detected": true,
+  "feature_drift_detected": true,
+  "reasons": [
+    "Prediction error drift detected (current_mae=666.67, ratio=1.8325; current_rmse=668.95, ratio=1.1793)",
+    "Feature distribution drift detected (volume_shift=0.3046, rain_share_shift=0.35)"
+  ],
+  "recommended_action": "Investigate elevated prediction error and feature/weather drift, validate incoming corridor telemetry, and trigger retraining review if needed."
+}

@@ -1,0 +1,50 @@
+{
+  "model_type": "LSTM",
+  "seq_len": 12,
+  "epochs_completed": 8,
+  "test_mae": 363.7966,
+  "test_rmse": 567.2328,
+  "test_r2": 0.9169,
+  "top_shap_features": [
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 106.3269
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 11.6169
+    },
+    {
+      "feature": "is_weekend",
+      "mean_abs_shap": 6.3552
+    },
+    {
+      "feature": "is_rush_hour",
+      "mean_abs_shap": 5.4197
+    },
+    {
+      "feature": "day_of_week",
+      "mean_abs_shap": 4.9122
+    },
+    {
+      "feature": "day_cos",
+      "mean_abs_shap": 4.5333
+    },
+    {
+      "feature": "weather_main_code",
+      "mean_abs_shap": 4.4854
+    },
+    {
+      "feature": "temp",
+      "mean_abs_shap": 4.2737
+    },
+    {
+      "feature": "clouds_all",
+      "mean_abs_shap": 3.958
+    },
+    {
+      "feature": "month",
+      "mean_abs_shap": 3.9572
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "kmeans_clustering": {
+    "features_used": [
+      "hour",
+      "traffic_volume",
+      "is_rush_hour",
+      "is_weekend",
+      "temp",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "weather_main_code",
+      "is_severe_weather",
+      "is_low_visibility",
+      "is_risky_weather"
+    ],
+    "k_evaluations": [
+      {
+        "k": 2,
+        "inertia": 456799.8859420844,
+        "silhouette_score": 0.32809451454888106
+      },
+      {
+        "k": 3,
+        "inertia": 402637.53363369784,
+        "silhouette_score": 0.3355629277672108
+      },
+      {
+        "k": 4,
+        "inertia": 354447.0391446869,
+        "silhouette_score": 0.3355629277672108
+      },
+      {
+        "k": 5,
+        "inertia": 322483.56459482305,
+        "silhouette_score": 0.26458682181452525
+      },
+      {
+        "k": 6,
+        "inertia": 271735.97334450355,
+        "silhouette_score": 0.2544035980308589
+      }
+    ],
+    "selected_k": 3,
+    "selected_silhouette": 0.3356,
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "row_count": 3915,
+        "share_pct": 8.12,
+        "hour_mean": 11.126,
+        "traffic_volume_mean": 3012.397,
+        "is_rush_hour_mean": 0.251,
+        "is_weekend_mean": 0.262,
+        "temp_mean": 274.522,
+        "rain_1h_mean": 0.336,
+        "snow_1h_mean": 0.001,
+        "clouds_all_mean": 78.042,
+        "weather_main_code_mean": 8.529,
+        "is_severe_weather_mean": 1.0,
+        "is_low_visibility_mean": 0.157,
+        "is_risky_weather_mean": 1.0,
+        "high_risk_rate": 0.4549,
+        "interpretation": "Moderate Steady Traffic (Weekday-Dominated, Adverse / High-Risk Weather)"
+      },
+      {
+        "cluster_id": 1,
+        "row_count": 36067,
+        "share_pct": 74.82,
+        "hour_mean": 11.824,
+        "traffic_volume_mean": 3345.524,
+        "is_rush_hour_mean": 0.248,
+        "is_weekend_mean": 0.287,
+        "temp_mean": 282.465,
+        "rain_1h_mean": 0.367,
+        "snow_1h_mean": 0.0,
+        "clouds_all_mean": 43.107,
+        "weather_main_code_mean": 1.469,
+        "is_severe_weather_mean": 0.0,
+        "is_low_visibility_mean": 0.0,
+        "is_risky_weather_mean": 0.0,
+        "high_risk_rate": 0.0,
+        "interpretation": "Moderate Steady Traffic (Weekday-Dominated, Normal / Mild Weather)"
+      },
+      {
+        "cluster_id": 2,
+        "row_count": 8222,
+        "share_pct": 17.06,
+        "hour_mean": 9.659,
+        "traffic_volume_mean": 3001.671,
+        "is_rush_hour_mean": 0.26,
+        "is_weekend_mean": 0.281,
+        "temp_mean": 278.865,
+        "rain_1h_mean": 0.19,
+        "snow_1h_mean": 0.001,
+        "clouds_all_mean": 63.147,
+        "weather_main_code_mean": 4.613,
+        "is_severe_weather_mean": 0.0,
+        "is_low_visibility_mean": 1.0,
+        "is_risky_weather_mean": 1.0,
+        "high_risk_rate": 0.4433,
+        "interpretation": "Moderate Steady Traffic (Weekday-Dominated, Adverse / High-Risk Weather)"
+      }
+    ]
+  },
+  "association_rule_mining": {
+    "congestion_volume_cutoffs": {
+      "low_moderate_cutoff": 2190.0,
+      "moderate_high_cutoff": 4573.0
+    },
+    "min_support": 0.02,
+    "min_confidence": 0.5,
+    "total_rules_found": 43,
+    "top_10_rules_by_lift": [
+      {
+        "antecedents": "Time=Night_00_05 & Day=Weekend",
+        "consequent": "Congestion=Low",
+        "support": 0.0726,
+        "confidence": 0.9986,
+        "lift": 2.9995,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05 + Weekend], the congestion level is 'Low' 99.9% of the time (occurring in 7.3% of all hours), which is 3.00x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Night_00_05 & Day=Weekend & Weather=Clear_Mild",
+        "consequent": "Congestion=Low",
+        "support": 0.0318,
+        "confidence": 0.9968,
+        "lift": 2.994,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05 + Weekend + Clear Mild], the congestion level is 'Low' 99.7% of the time (occurring in 3.2% of all hours), which is 2.99x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Clear_Mild",
+        "consequent": "Congestion=High",
+        "support": 0.0383,
+        "confidence": 0.9226,
+        "lift": 2.7696,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Clear Mild], the congestion level is 'High' 92.3% of the time (occurring in 3.8% of all hours), which is 2.77x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Cloudy_Overcast",
+        "consequent": "Congestion=High",
+        "support": 0.0301,
+        "confidence": 0.9076,
+        "lift": 2.7244,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Cloudy Overcast], the congestion level is 'High' 90.8% of the time (occurring in 3.0% of all hours), which is 2.72x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Rain_or_LowVis",
+        "consequent": "Congestion=High",
+        "support": 0.0335,
+        "confidence": 0.9073,
+        "lift": 2.7236,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Rain or LowVis], the congestion level is 'High' 90.7% of the time (occurring in 3.4% of all hours), which is 2.72x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday",
+        "consequent": "Congestion=High",
+        "support": 0.1099,
+        "confidence": 0.9009,
+        "lift": 2.7044,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday], the congestion level is 'High' 90.1% of the time (occurring in 11.0% of all hours), which is 2.70x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Night_00_05 & Weather=Clear_Mild",
+        "consequent": "Congestion=Low",
+        "support": 0.0934,
+        "confidence": 0.8988,
+        "lift": 2.6998,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05 + Clear Mild], the congestion level is 'Low' 89.9% of the time (occurring in 9.3% of all hours), which is 2.70x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Night_00_05",
+        "consequent": "Congestion=Low",
+        "support": 0.2259,
+        "confidence": 0.8865,
+        "lift": 2.6629,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05], the congestion level is 'Low' 88.7% of the time (occurring in 22.6% of all hours), which is 2.66x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Night_00_05 & Weather=Cloudy_Overcast",
+        "consequent": "Congestion=Low",
+        "support": 0.0547,
+        "confidence": 0.884,
+        "lift": 2.6553,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05 + Cloudy Overcast], the congestion level is 'Low' 88.4% of the time (occurring in 5.5% of all hours), which is 2.66x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Night_00_05 & Weather=Rain_or_LowVis",
+        "consequent": "Congestion=Low",
+        "support": 0.0581,
+        "confidence": 0.8683,
+        "lift": 2.6081,
+        "plain_language_explanation": "When traffic occurs during [Night 00 05 + Rain or LowVis], the congestion level is 'Low' 86.8% of the time (occurring in 5.8% of all hours), which is 2.61x more likely than random baseline."
+      }
+    ],
+    "top_5_high_congestion_rules": [
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Clear_Mild",
+        "consequent": "Congestion=High",
+        "support": 0.0383,
+        "confidence": 0.9226,
+        "lift": 2.7696,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Clear Mild], the congestion level is 'High' 92.3% of the time (occurring in 3.8% of all hours), which is 2.77x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Cloudy_Overcast",
+        "consequent": "Congestion=High",
+        "support": 0.0301,
+        "confidence": 0.9076,
+        "lift": 2.7244,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Cloudy Overcast], the congestion level is 'High' 90.8% of the time (occurring in 3.0% of all hours), which is 2.72x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday & Weather=Rain_or_LowVis",
+        "consequent": "Congestion=High",
+        "support": 0.0335,
+        "confidence": 0.9073,
+        "lift": 2.7236,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday + Rain or LowVis], the congestion level is 'High' 90.7% of the time (occurring in 3.4% of all hours), which is 2.72x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Morning_Rush_06_09 & Day=Weekday",
+        "consequent": "Congestion=High",
+        "support": 0.1099,
+        "confidence": 0.9009,
+        "lift": 2.7044,
+        "plain_language_explanation": "When traffic occurs during [Morning Rush 06 09 + Weekday], the congestion level is 'High' 90.1% of the time (occurring in 11.0% of all hours), which is 2.70x more likely than random baseline."
+      },
+      {
+        "antecedents": "Time=Evening_Rush_15_18 & Day=Weekday & Weather=Clear_Mild",
+        "consequent": "Congestion=High",
+        "support": 0.0407,
+        "confidence": 0.8528,
+        "lift": 2.56,
+        "plain_language_explanation": "When traffic occurs during [Evening Rush 15 18 + Weekday + Clear Mild], the congestion level is 'High' 85.3% of the time (occurring in 4.1% of all hours), which is 2.56x more likely than random baseline."
+      }
+    ]
+  }
+}

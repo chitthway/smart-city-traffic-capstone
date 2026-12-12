@@ -1,0 +1,36 @@
+{
+  "task": "Task 6.4: Monitoring",
+  "overall_drift_alert": true,
+  "prediction_error_drift": {
+    "status": "evaluated",
+    "drift_detected": true,
+    "sample_count": 6,
+    "current_mae": 666.67,
+    "reference_mae": 363.8,
+    "mae_ratio": 1.8325,
+    "current_rmse": 668.95,
+    "reference_rmse": 567.23,
+    "rmse_ratio": 1.1793,
+    "thresholds": {
+      "mae_ratio_threshold": 1.25,
+      "rmse_ratio_threshold": 1.25
+    }
+  },
+  "feature_distribution_drift": {
+    "status": "evaluated",
+    "drift_detected": true,
+    "traffic_volume": {
+      "reference_mean": 2900.0,
+      "current_mean": 3783.33,
+      "relative_shift": 0.3046,
+      "threshold": 0.2
+    },
+    "rain_condition_share": {
+      "reference_share": 0.15,
+      "current_share": 0.5,
+      "absolute_shift": 0.35,
+      "threshold": 0.2
+    }
+  },
+  "recommended_action": "Inspect recent weather/volume shifts, log drift alert, and re-evaluate model performance."
+}

@@ -1,0 +1,36 @@
+{
+  "task": "Task 6.2: Experiment tracking",
+  "experiment_name": "capstone_part3_traffic_dl",
+  "reference_run_id": "7f8da93b3d8b4b70b17659edf29cfa78",
+  "verification_run_id": "7f8da93b3d8b4b70b17659edf29cfa78",
+  "mlflow_api_logged": false,
+  "tracked_components": {
+    "parameters": {
+      "model_type": "LSTM",
+      "seq_len": "12",
+      "batch_size": "128",
+      "num_features": "18",
+      "epochs_requested": "8",
+      "epochs_completed": "8",
+      "model_version": "v2_lstm_mlflow_7f8da93b",
+      "source_run_id": "7f8da93b3d8b4b70b17659edf29cfa78"
+    },
+    "metrics": {
+      "test_r2": 0.9168707132339478,
+      "test_rmse": 567.2327564589337,
+      "test_mae": 363.7966003417969
+    },
+    "model_versions": [
+      "v1_baseline_reference",
+      "v2_lstm_mlflow_7f8da93b"
+    ],
+    "experiments": [
+      "capstone_part3_traffic_dl"
+    ]
+  },
+  "artifacts": {
+    "mlflow_dir": "mlflow/",
+    "task4_tracking_json": "outputs/task4_mlflow_tracking.json",
+    "model_registry_json": "deployment/model_registry.json"
+  }
+}

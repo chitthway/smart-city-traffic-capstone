@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/chitthwayhnit/Desktop/part3_machine_learning/mlflow/744584803691915141/7f8da93b3d8b4b70b17659edf29cfa78/artifacts
+end_time: 1795524617588
+entry_point_name: ''
+experiment_id: '744584803691915141'
+lifecycle_stage: active
+run_id: 7f8da93b3d8b4b70b17659edf29cfa78
+run_name: lstm_traffic_demand_shap
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795524583310
+status: 3
+tags: []
+user_id: chitthwayhnit

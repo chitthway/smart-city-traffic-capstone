@@ -1,0 +1,29 @@
+{
+  "task": "Task 4: MLflow Experiment Tracking",
+  "selected_technique": "MLflow for Experiment Tracking",
+  "tracking_uri": "file:///Users/chitthwayhnit/Desktop/part3_machine_learning/mlflow",
+  "total_experiments": 1,
+  "total_runs": 1,
+  "runs": [
+    {
+      "experiment_id": "744584803691915141",
+      "experiment_name": "capstone_part3_traffic_dl",
+      "run_id": "7f8da93b3d8b4b70b17659edf29cfa78",
+      "status": "FINISHED",
+      "params": {
+        "epochs_completed": "8",
+        "num_features": "18",
+        "model_type": "LSTM",
+        "seq_len": "12",
+        "batch_size": "128",
+        "epochs_requested": "8"
+      },
+      "metrics": {
+        "test_r2": 0.9168707132339478,
+        "test_rmse": 567.2327564589337,
+        "test_mae": 363.7966003417969
+      },
+      "artifact_uri": "file:///Users/chitthwayhnit/Desktop/part3_machine_learning/mlflow/744584803691915141/7f8da93b3d8b4b70b17659edf29cfa78/artifacts"
+    }
+  ]
+}

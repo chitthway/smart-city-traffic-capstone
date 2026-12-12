@@ -1,0 +1,65 @@
+
+# Capstone Part 3: Smart City Traffic Forecasting, Recommendation, Deployment & Monitoring
+
+## 1. Project Overview
+This repository contains the Capstone Part 3 implementation for traffic volume forecasting (`v2_lstm_mlflow_7f8da93b`, MLflow run `7f8da93b3d8b4b70b17659edf29cfa78`), travel/low-traffic window recommendations (`recommendation_system/`), FastAPI deployment mock-up (`deployment/app.py`), drift monitoring and alerting (`monitoring/monitor.py`, `monitoring/alerting.py`), and responsible AI reporting (`bias_and_fairness_report.md` and `final_capstone_report.md`).
+
+## 2. Dataset & Proxy Disclosure
+- **No Raw External Accident Dataset Sourced:** This project **did not source a standalone real-world traffic accident dataset**; instead, it uses **documented proxy indicators and simulated/derived traffic & weather inputs** (such as hourly vehicle volume, sequence/time context, weather/rain share multipliers, and derived low-traffic window recommendations) to model congestion/travel risk and evaluate drift/alerting scenarios.
+- See `bias_and_fairness_report.md` and `final_capstone_report.md` for full details on proxy assumptions, sampling/coverage limitations, and associated risks.
+
+## 3. Project Structure
+- `src/` — Data preparation (`data_prep.py`), baseline/supervised training (`train_models.py`), unsupervised analysis (`unsupervised.py`), deep learning (`deep_learning.py`), and MLflow tracking (`mlflow_tracker.py`)
+- `models/` — Saved baseline and sequence (LSTM) models
+- `outputs/` — Evaluation metrics and JSON summaries (e.g., `task4_mlflow_tracking.json`)
+- `mlflow/` — MLflow experiment tracking artifacts and run logs
+- `recommendation_system/` — Travel / low-traffic recommendation module (`recommender.py`)
+- `deployment/` — FastAPI deployment mock-up (`app.py`) and `model_registry.json`
+- `monitoring/` — Drift monitoring (`monitor.py`), alerting (`alerting.py`), `task6_4_monitoring_summary.json`, and `task6_5_alerting_summary.json`
+- `bias_and_fairness_report.md` — Task 7.1 bias and fairness report
+- `final_capstone_report.md` — End-to-end Capstone Part 3 methodology and findings report
+- `README.md` — Project structure, run instructions, models, logging, reproducibility, and dataset/proxy disclosure
+
+## 4. Tools & Technologies Used
+- **Language & Environment:** Python
+- **Data, Modeling & Deep Learning:** NumPy, pandas, scikit-learn, and sequence/deep learning (LSTM) libraries
+- **Experiment Tracking & Serving:** MLflow (`mlflow/`), FastAPI (`deployment/app.py`), and `uvicorn` / `TestClient`
+- **Reporting & Monitoring:** JSON summary outputs and Markdown reports
+
+## 5. How to Run
+Run commands from the project root (`capstone_part3`):
+
+1. **Data Preparation & Pipeline Scripts (`src/`):**
+   - `python src/data_prep.py`
+   - `python src/train_models.py`
+   - `python src/unsupervised.py`
+   - `python src/deep_learning.py`
+   - `python src/mlflow_tracker.py`
+
+2. **FastAPI Mini-Application Check (`TestClient`):**
+   `python -c "from fastapi.testclient import TestClient; from deployment.app import app; c = TestClient(app); print(c.get('/health').status_code, c.post('/predict', json={'hour': 8, 'is_weekend': 0, 'weather': 'clear'}).status_code)"`
+
+3. **Task 6.4 Monitoring Simulation:**
+   `python monitoring/monitor.py`
+
+4. **Task 6.5 Alerting Evaluation:**
+   `python monitoring/alerting.py`
+
+## 6. Machine Learning Models
+- **Sequence Model (`v2_lstm_mlflow_7f8da93b`):** LSTM-based forecasting model tracked under MLflow run `7f8da93b3d8b4b70b17659edf29cfa78` and stored under `models/` and `model_registry.json`.
+- **Baseline & Companion Models:** Built and evaluated across `src/train_models.py`, `src/unsupervised.py`, and `src/deep_learning.py`, with metrics recorded in `outputs/`.
+
+## 7. Logging & Artifacts
+- **Experiment & Model Logs:** Stored in `mlflow/` (run artifacts and logs) and `outputs/task4_mlflow_tracking.json`.
+- **Monitoring & Alerting Logs/Summaries:** Written to `monitoring/task6_4_monitoring_summary.json` and `monitoring/task6_5_alerting_summary.json` when running the monitoring and alerting scripts.
+
+## 8. Reproducibility
+To reproduce the main workflow from the `capstone_part3` root directory:
+1. Prepare data and train/track models using `src/data_prep.py`, `src/train_models.py`, `src/unsupervised.py`, `src/deep_learning.py`, and `src/mlflow_tracker.py`.
+2. Inspect tracked runs and metrics in `mlflow/` and `outputs/task4_mlflow_tracking.json`.
+3. Verify the API endpoint via `deployment/app.py` and run `monitoring/monitor.py` and `monitoring/alerting.py`.
+4. Review `bias_and_fairness_report.md` and `final_capstone_report.md` for full evaluation findings.
+
+## 9. Assumptions & Limitations
+- Reliance on proxy indicators and simulated/derived inputs rather than standalone external traffic accident records means congestion/risk outputs reflect modeled scenarios rather than observed crash counts.
+- See `bias_and_fairness_report.md` and `final_capstone_report.md` for detailed assumptions, bias/fairness checks, and operational limitations. 

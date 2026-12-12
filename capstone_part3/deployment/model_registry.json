@@ -1,0 +1,53 @@
+{
+  "task": "Task 6.1: Model Versioning",
+  "selected_deployment_version": "v2_lstm_mlflow_7f8da93b",
+  "selection_rationale": "Selected for capturing temporal sequence patterns (seq_len=12, 18 features) with reproducible MLflow run tracking and strong test R2/RMSE/MAE performance.",
+  "versions": [
+    {
+      "version": "v1_baseline_reference",
+      "stage": "experimentation_baseline",
+      "model_family": "Tabular / Classical Baseline Reference",
+      "status": "superseded_for_deployment",
+      "notes": "Earlier non-sequence reference before LSTM sequence tracking; superseded by sequence LSTM model.",
+      "metrics": {
+        "r2": null,
+        "rmse": null,
+        "mae": null
+      }
+    },
+    {
+      "version": "v2_lstm_mlflow_7f8da93b",
+      "stage": "deployment_candidate",
+      "experiment_name": "capstone_part3_traffic_dl",
+      "run_id": "7f8da93b3d8b4b70b17659edf29cfa78",
+      "model_family": "LSTM",
+      "status": "selected_candidate",
+      "parameters": {
+        "seq_len": "12",
+        "batch_size": "128",
+        "num_features": "18",
+        "epochs_requested": "8",
+        "epochs_completed": "8"
+      },
+      "metrics": {
+        "test_r2": 0.9168707132339478,
+        "test_rmse": 567.2327564589337,
+        "test_mae": 363.7966003417969
+      },
+      "artifact_sources": {
+        "mlflow_dir": "mlflow/",
+        "task4_summary": "outputs/task4_mlflow_tracking.json",
+        "models_files": [
+          "models/clf_logistic_regression.joblib",
+          "models/clf_random_forest.joblib",
+          "models/feature_columns.json",
+          "models/kmeans_traffic_clusters.joblib",
+          "models/lstm_scalers.joblib",
+          "models/lstm_traffic_model.keras",
+          "models/reg_random_forest.joblib",
+          "models/reg_ridge.joblib"
+        ]
+      }
+    }
+  ]
+}
